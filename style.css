@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #cbe2cb;
+    min-height: 100vh;
+    color: #61a770;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+
+.app-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: rgb(158, 180, 157);
+    min-height: 100vh;
+    box-shadow: 0 4px 6px -1px rgba(83, 76, 76, 0.1);
+    padding: 20px;
+}
+
+.header {
+    background: linear-gradient(135deg, #61a770 0%, #9bbe92 50%, #c5e0c5 100%);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-content {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.header-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.025em;
+}
+
+.header-content h1 i {
+    margin-right: 0.75rem;
+    color: #55b131;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    opacity: 0.95;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+}
+
+
+.main-content {
+    margin-top: 40px;
+}
+
+.intro-section {
+    margin-bottom: 40px;
+}
+
+.game-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.games-section {
+    margin-top: 40px;
+}
+
+.games-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.games-list li {
+    background: #eee;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+
+@media (max-width: 768px) {
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .header-content .subtitle {
+        font-size: 1rem;
+    }
+
+    .intro-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .games-list li {
+        font-size: 1rem;
+        padding: 10px;
+    }
+}
